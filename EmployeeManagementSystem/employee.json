@@ -1,0 +1,26 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace EmployeeManagementSystem
+{
+    class employee
+  {
+    [
+      {
+        "Id": 1,
+        "Name": "Rahul",
+        "Department": "IT",
+        "Salary": 50000
+      },
+      {
+        "Id": 2,
+        "Name": "Sneha",
+        "Department": "HR",
+        "Salary": 45000
+      }
+    ]
+  }
+}

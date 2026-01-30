@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "Name": "Rahul",
+    "Department": "Development",
+    "Salary": 43212321.0
+  },
+  {
+    "Id": 2,
+    "Name": "Rushikesh",
+    "Department": "QA",
+    "Salary": 24131243.0
+  },
+  {
+    "Id": 3,
+    "Name": "Saif",
+    "Department": "BA",
+    "Salary": 4324141.0
+  },
+  {
+    "Id": 4,
+    "Name": "Nishant",
+    "Department": "Project Manager",
+    "Salary": 4123414.0
+  }
+]
